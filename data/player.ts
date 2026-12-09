@@ -16,8 +16,8 @@ export const playerData = {
   footballPosition: "Atacante",
   futsalPosition: "Pivô",
 
-  height: "1,34 m",
-  weight: "28 kg",
+  height: "1,36 m",
+  weight: "30 kg",
   dominantFoot: "Direito",
 
   matches: 62,

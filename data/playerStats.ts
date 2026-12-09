@@ -1,8 +1,8 @@
 export const playerStats = {
   official: {
-    matches: 76,
-    goals: 145,
-    updatedAt: "2026-10-29",
+    matches: 97,
+    goals: 165,
+    updatedAt: "2026-12-09",
   },
 
   penalties: {

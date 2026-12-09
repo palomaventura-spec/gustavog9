@@ -86,7 +86,7 @@ export default function FeaturedVideo() {
         </p>
 
         <a
-          href="#key-matches"
+          href="#scout-room"
           className="mx-auto mt-12 flex w-fit flex-col items-center gap-2 text-zinc-600 transition hover:text-[#C8A95A]"
         >
           <span className="text-[10px] font-black uppercase tracking-[0.3em]">

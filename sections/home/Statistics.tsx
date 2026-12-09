@@ -19,12 +19,12 @@ export default function Statistics() {
           title="Estatísticas"
         />
 
-        <div className="grid gap-0 border-y border-white/10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-0 border-y border-white/10 sm:grid-cols-3 lg:grid-cols-3">
           {careerStatistics.map((stat, index) => (
             <article
               key={stat.label}
-              className={`group relative px-6 py-10 transition hover:bg-white/[0.025] sm:px-8 lg:py-12 ${
-                index % 2 !== 0 ? "sm:border-l sm:border-white/10" : ""
+              className={`group relative px-6 py-10 text-center transition hover:bg-white/[0.025] sm:px-8 lg:py-12 ${
+                index > 0 ? "sm:border-l sm:border-white/10" : ""
               } ${
                 index > 1 ? "border-t border-white/10 lg:border-t-0" : ""
               } ${
