@@ -60,39 +60,6 @@ export default function ScoutRoom() {
           </button>
         </div>
 
-        <article className="mb-10 overflow-hidden rounded-xl border border-[#C8A95A]/40 bg-[#10141a] lg:grid lg:grid-cols-[1.15fr_0.85fr]">
-          <button
-            type="button"
-            onClick={() => setActiveVideo({ youtubeId: "QAun799ebiM", title: "G9 — Destaque da transmissão" })}
-            aria-label="Assistir destaque do Gustavo na transmissão dentro do site"
-            className="group relative block aspect-video w-full overflow-hidden bg-[#171b22] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8A95A]"
-          >
-            <span
-              className="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
-              style={{ backgroundImage: 'url("https://i.ytimg.com/vi/QAun799ebiM/hqdefault.jpg")' }}
-            />
-            <span className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-black/20" />
-            <span className="absolute inset-0 flex items-center justify-center">
-              <span className="flex size-16 items-center justify-center rounded-full border border-[#E6CF94]/70 bg-black/70 text-[#E6CF94] transition-transform group-hover:scale-110">
-                <Play size={24} fill="currentColor" aria-hidden="true" />
-              </span>
-            </span>
-            <span className="absolute bottom-4 left-4 text-xs font-black uppercase tracking-widest text-white">Assistir aqui</span>
-          </button>
-          <div className="flex flex-col justify-center p-6 sm:p-8">
-            <p className="text-xs font-black uppercase tracking-[0.22em] text-[#C8A95A]">Destaque da transmissão</p>
-            <h3 className="mt-4 text-2xl font-black uppercase leading-tight text-white sm:text-3xl">Gustavo G9 em destaque na partida</h3>
-            <p className="mt-4 text-sm leading-7 text-zinc-400">Vídeo produzido pela transmissão da partida com destaque para Gustavo. Registro audiovisual externo, apresentado sem avaliação técnica atribuída.</p>
-            <button
-              type="button"
-              onClick={() => setActiveVideo({ youtubeId: "QAun799ebiM", title: "G9 — Destaque da transmissão" })}
-              className="mt-6 inline-flex w-fit items-center gap-2 rounded-full border border-[#C8A95A]/60 px-5 py-3 text-xs font-black uppercase tracking-wider text-[#E6CF94] transition hover:bg-[#C8A95A]/10"
-            >
-              <Play size={15} fill="currentColor" aria-hidden="true" /> Reproduzir no site
-            </button>
-          </div>
-        </article>
-
         <div className="mb-7 flex flex-wrap items-center gap-2" aria-label="Filtrar vídeos por modalidade">
           <SlidersHorizontal size={17} className="mr-2 text-[#C8A95A]" aria-hidden="true" />
           {filters.map((item) => (
